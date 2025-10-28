@@ -7,17 +7,15 @@ __pycache__/
 env/
 venv/
 
-# 项目特定 - 排除工作文件
-*.mp4
-!samples/ending/*.mp4
-*.srt
-*.jpg
-*.jpeg
-*.png
-!samples/**/*.jpg
-!samples/**/*.png
-*_temp*
-*_normalized_*
+# 项目特定 - 工作文件夹
+ending/*
+!ending/.gitkeep
+
+input/*
+!input/.gitkeep
+
+overlay/*
+!overlay/.gitkeep
 
 # 编辑器
 .vscode/
